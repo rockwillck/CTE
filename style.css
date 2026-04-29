@@ -25,4 +25,5 @@ h1 {
 	text-align: center;
 	font-family: monospace;
 	width: 90%;
+	filter:drop-shadow(0 0 10px rgba(0, 0, 0, 0.3));
 }
